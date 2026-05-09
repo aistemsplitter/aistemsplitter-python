@@ -9,7 +9,13 @@ Official Python SDK for the AIStemSplitter public API.
 
 ## Installation
 
-The package source is prepared for conda-forge review. After publication:
+Install from PyPI:
+
+```sh
+pip install aistemsplitter
+```
+
+The conda-forge package is in review. After conda-forge publication:
 
 ```sh
 conda install -c conda-forge aistemsplitter
