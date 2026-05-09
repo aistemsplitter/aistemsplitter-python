@@ -3,7 +3,7 @@ from __future__ import annotations
 import json
 import time
 from dataclasses import dataclass
-from typing import Any, Callable
+from typing import Any, Callable, Optional, Union
 from urllib.error import HTTPError
 from urllib.parse import quote
 from urllib.request import Request, urlopen
@@ -11,8 +11,8 @@ from urllib.request import Request, urlopen
 DEFAULT_BASE_URL = "https://api.aistemsplitter.org/v1"
 
 Transport = Callable[
-    [str, str, dict[str, str], bytes | None],
-    tuple[int, dict[str, str], dict[str, Any] | bytes | str],
+    [str, str, dict[str, str], Optional[bytes]],
+    tuple[int, dict[str, str], Union[dict[str, Any], bytes, str]],
 ]
 Sleep = Callable[[float], None]
 
